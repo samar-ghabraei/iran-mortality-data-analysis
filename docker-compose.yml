@@ -4,6 +4,8 @@ services:
   python-app:
     build: .
     container_name: mortality-python
+    ports:
+    - "8888:8888"
     volumes:
       - .:/app
     environment:
