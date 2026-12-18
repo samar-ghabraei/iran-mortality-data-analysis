@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 This project analyzes weekly mortality data in Iran from 1395 to 1399 (2016–2021) using Python and PostgreSQL.
 
@@ -6,7 +6,7 @@ The main objective is to design and implement a relational database for storing 
 
 The project also integrates provincial population data to calculate and compare mortality-to-population ratios.
 
-##Objectives
+## Objectives
 
 Design a relational database for storing weekly mortality statistics.
 
@@ -24,7 +24,7 @@ Calculate provincial mortality-to-population ratios.
 
 Visualize the results using Python and Matplotlib.
 
-##Technologies Used
+## Technologies Used
 
 Python – Data processing and analysis
 
@@ -44,7 +44,7 @@ Jupyter Notebook – Interactive analysis and experimentation
 
 Git & GitHub – Version control
 
-##Project Structure
+## Project Structure
 ```text
 iran-mortality-data-analysis/
 │
@@ -67,7 +67,7 @@ iran-mortality-data-analysis/
 ├── requirements.txt
 └── README.md
 ```
-##Dataset
+## Dataset
 
 The project uses weekly mortality statistics for Iran covering five years, from 1395 to 1399.
 
@@ -85,7 +85,7 @@ Number of deaths
 
 An additional CSV file, Iran_population.csv, contains population figures for 31 Iranian provinces.
 
-##Database Design
+## Database Design
 
 The PostgreSQL database consists of three main tables:
 
@@ -117,7 +117,7 @@ age
 
 This prevents duplicate mortality records from being inserted into the database.
 
-##Data Import and Processing
+## Data Import and Processing
 
 The raw Excel files are processed using Pandas and imported into PostgreSQL through Psycopg2.
 
@@ -133,7 +133,7 @@ Preventing duplicate records using PostgreSQL's ON CONFLICT DO NOTHING clause.
 
 Importing provincial population data and associating it with the corresponding provinces.
 
-##Data Analysis
+## Data Analysis
 
 The following analytical tasks are performed using SQL queries executed through Psycopg2:
 
@@ -169,7 +169,7 @@ The results are visualized to compare changes across provinces and years.
 
 Note: The population dataset provides one population figure per province. Therefore, the same population value is used for all years in this analysis. The resulting ratios should be interpreted as approximate comparisons rather than exact annual mortality rates.
 
-##Key Findings
+## Key Findings
 
 The analysis produced the following observations:
 
