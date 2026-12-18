@@ -89,13 +89,13 @@ An additional CSV file, Iran_population.csv, contains population figures for 31 
 
 The PostgreSQL database consists of three main tables:
 
-| Table Name | Description |
+| **Table Name** | **Description** |
 | --- | --- |
-| provinces | Stores province identifiers, names, and population figures.|
+| provinces | Stores province identifiers, names, and population figures|
 
-| dates | Stores weekly date identifiers and their corresponding years.|
+| dates | Stores weekly date identifiers and their corresponding years|
 
-| weekly_deaths | Stores weekly mortality records by province, gender, and age group.|
+| weekly_deaths | Stores weekly mortality records by province, gender, and age group|
 
 The weekly_deaths table uses a composite primary key consisting of:
 
