@@ -90,7 +90,7 @@ An additional CSV file, Iran_population.csv, contains population figures for 31 
 The PostgreSQL database consists of three main tables:
 
 | Table Name | Description |
-|---|---|
+| --- | --- |
 | provinces | Stores province identifiers, names, and population figures.|
 
 | dates | Stores weekly date identifiers and their corresponding years.|
@@ -121,7 +121,7 @@ The import process includes:
 
 3. Populating the database tables.
 
-4.Preventing duplicate records using PostgreSQL's ON CONFLICT DO NOTHING clause.
+4. Preventing duplicate records using PostgreSQL's ON CONFLICT DO NOTHING clause.
 
 5. Importing provincial population data and associating it with the corresponding provinces.
 
