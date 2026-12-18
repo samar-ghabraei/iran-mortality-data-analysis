@@ -163,10 +163,7 @@ Adding population figures to the provinces table and calculating the ratio of an
 
 The ratio is calculated as:
 
-[
-\text{Mortality Ratio} =
-\frac{\text{Total Annual Deaths}}{\text{Province Population}}
-]
+**Mortality Ratio = Total Annual Deaths / Province Population**
 
 The results are visualized to compare changes across provinces and years.
 
